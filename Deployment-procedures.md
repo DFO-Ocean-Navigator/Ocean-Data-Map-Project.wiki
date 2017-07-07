@@ -1,1 +1,1 @@
-This page is to describe the process for committing, merging, code reviews and Deployment to the main server 
+This page is to describe the process of committing, merging, code reviews and Deployment to the main server 
