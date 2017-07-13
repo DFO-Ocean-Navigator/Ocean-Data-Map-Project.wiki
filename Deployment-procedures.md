@@ -28,7 +28,7 @@ on the fly Class 4)
 3. Push changes to a **development** branch on the central Git
    repository (hosted on GitHub)
 
-4. Merge changes to the **master** branch on the central Git repository
+4. Merge changes to the **master** branch on the central Git repository and set version name using [Semantic Versioning](http://semver.org/). 
 
 5. Pull the updates to the production computer Dory
 
