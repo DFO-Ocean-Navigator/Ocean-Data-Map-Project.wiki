@@ -16,7 +16,7 @@ the global projection will be the view that most users will need, however for us
 
 ### Basemap
 
-This drop down allows the user to select the type of underlying map. This will affect how the land appears.athymetry
+This drop down allows the user to select the type of underlying map. This will affect how the land appears.
 
 using the "Show Bathymetry Contours" check box Bathymetry lines in the ocean can be turned on of off.
 
