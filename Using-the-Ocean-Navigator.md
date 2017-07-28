@@ -79,7 +79,20 @@ Pressing on the line or dot will also reopen the window.
 
 This cycle arrow button simply clears the map of any points, lines or areas that have been selected. It doses not reset other settings. To reset everything uses the browsers refresh button.
 
+## keyboard shortcuts and Other
+### plotting multiple points 
 
+There are 2 keyboard shortcuts built in. 
+when there have been multiple points displayed on the map (ex from an uploaded csv file), multiple can be selected at the same time
+
+#### shift
+This can be done by pressing shift and then clicking on the point(s) you would like to view. After selecting all the points, press plot to have them all drawn on the same graph. 
+
+#### Ctrl
+Pressing and holding Ctrl will allow the user to draw a selection box to select multiple points at the same time. After selecting all the points, press plot to have them all drawn on the same graph. 
+
+### Quick zoom
+Pressing and holding shift will allow for an area to selected for a quick zoom.  
 
 ## citations
 
