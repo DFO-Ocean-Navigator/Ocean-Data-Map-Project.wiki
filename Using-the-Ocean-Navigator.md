@@ -18,11 +18,11 @@ the global projection will be the view that most users will need, however for us
 
 This drop down allows the user to select the type of underlying map. This will affect how the land appears.
 
-using the "Show Bathymetry Contours" check box Bathymetry lines in the ocean can be turned on of off.
+using the "Show Bathymetry Contours" check box Bathymetry lines in the ocean can be turned on or off.
 
 ### Dataset
 
-this allows for a selection fo the different data sets, som datasets contain different types of data and some have recorded the same data in different ways.
+this allows for a selection of the different data sets, some datasets contain different types of data and some have recorded the same data in different ways.
 
 ### Variable
 
@@ -57,6 +57,10 @@ when drawing a shape or line search click will add a new point in the line for a
 click to end on that point which will end the shape by linking that point to the start. Clicking on the same point twice in a row is also how to end drawing a line.
 
 after the selection has been made a new window will open showing the section of map selected.
+
+#### CSV format
+
+When uploading a CSV file (Comma Separated Value) there must be a header line. This header must contain the terms "latitude" and "longitude" to indicate which columns hold this information. These columns will then be used for plotting the points/lines/Areas. If there are extra columns they will be ignored. an example file can be seen [here](https://github.com/DFO-Ocean-Navigator/Ocean-Data-Map-Project/wiki/example-CSV).
 
 ### Class 4
 'Class 4' is an ocean data standard of directly observed data. The purpose of this standard format is so that predictive models can be compared against the true observe data at a particulate location. this can aid in the validations of predictive models and helps predictive models reduce their discrepancies.
