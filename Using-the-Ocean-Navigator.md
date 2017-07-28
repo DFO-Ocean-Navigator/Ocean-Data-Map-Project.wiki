@@ -81,7 +81,7 @@ Pressing on the line or dot will also reopen the window.
 
 ### Rest map/Refresh
 
-This cycle arrow button simply clears the map of any points, lines or areas that have been selected. It doses not reset other settings. To reset everything uses the browsers refresh button.
+This cycle arrow button simply clears the map of any points, lines or areas that have been selected. It does not reset other settings. To reset everything uses the browsers refresh button.
 
 ## keyboard shortcuts and Other
 ### plotting multiple points 
@@ -89,15 +89,20 @@ This cycle arrow button simply clears the map of any points, lines or areas that
 There are 2 keyboard shortcuts built in. 
 when there have been multiple points displayed on the map (ex from an uploaded csv file), multiple can be selected at the same time
 
-#### shift
+#### Point by point
 This can be done by pressing shift and then clicking on the point(s) you would like to view. After selecting all the points, press plot to have them all drawn on the same graph. 
 
-#### Ctrl
-Pressing and holding Ctrl will allow the user to draw a selection box to select multiple points at the same time. After selecting all the points, press plot to have them all drawn on the same graph. 
+#### Selection box
+Pressing and holding Ctrl will allow the user to draw a selection box to select multiple points at the same time. After selecting the desired points, press plot to have them all drawn on the same graph. 
+
+### Drawing curved lines
+After selecting the option to draw a line or area from the tool bar, a curved line can be drawn by pressing and holding shift while drawing the line. 
 
 ### Quick zoom
-Pressing and holding shift will allow for an area to selected for a quick zoom.  
+Pressing and holding shift will allow for an area to selected for a quick zoom. 
 
-## citations
+
+
+## Citations
 
 Hernandez, F. "List of internal metrics for the MERSEA GODAE global ocean: specification for implementation. MERSEA IP report MERSEA-WP05-MERCA-STR-0015-01C. doc." (2007).
