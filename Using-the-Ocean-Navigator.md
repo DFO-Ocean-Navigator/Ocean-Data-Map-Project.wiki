@@ -50,6 +50,7 @@ this scale will remain the same as the view is changed. pressing the Default but
 ## Top Bar
 ![map setting top bar](https://3.bp.blogspot.com/-HciIgD7LLN4/WV-UtceUi2I/AAAAAAAAAAs/2FrkOU5xH1IaRNoiFd2viKzcf61tKi0VQCLcBGAs/s1600/top_bar_settings.png)
 
+### Drawing 
 The top bar has serval tools that allow for more detailed analyses of the selected data.
 the point, line, and area options have some predefined selections that can be chosen
 in addition, in the drop-down lists there is also the option to upload a CSV of points or a to draw your own. you can also draw your own line/shape simply by clicking on the respective button.
