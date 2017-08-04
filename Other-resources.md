@@ -1,0 +1,2 @@
+here is a map showing the tripolar projection used for the data source for RIOPS and GIOPS Daily  https://portal.enes.org/storm/models-and-experiments
+![Tripolar projection source](https://portal.enes.org/storm/models-and-experiments/figures/MPIOM_TP6M_grid_NH_1.png)
