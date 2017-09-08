@@ -1,4 +1,4 @@
-Welcome to the Ocean-Data-Map-Project wiki!
+Welcome to the Ocean-Data-Map-Project wiki! This wiki is intended for developers of the project to document procedures for deploying and maintaining the website. If you are looking for information about using the Ocean Navigator please see the [manual](https://dfo-ocean-navigator.github.io/Ocean-Navigator-Manual/). 
 
 The git branch procedure should follow this ["successful Git branching model"](http://nvie.com/posts/a-successful-git-branching-model/)
 
