@@ -30,7 +30,7 @@ on the fly Class 4)
 
 4. Merge changes to the **master** branch on the central Git repository and set version name using [Semantic Versioning](http://semver.org/). 
 
-5. Pull the updates to the production computer Dory
+5. Pull the updates to the production computer Dory (note the datasetconfig.cfg file seems to be in a git ignore so the dory version is a little different than the git hub version) 
 
 6. Re-generate the JavaScript files (if necessary) on Dory
 
