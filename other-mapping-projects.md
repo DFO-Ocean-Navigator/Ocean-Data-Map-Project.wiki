@@ -10,3 +10,8 @@
 
 # Ocean Currents
 [GlobCurrent](http://globcurrent.oceandatalab.com) interactive map showing ocean currents from satellite observations and model derivations.
+
+# Drifter/Argo and measurement tracker 
+[EMODnet](http://www.emodnet-physics.eu/Map/) European Marine Observation and Data Network
+[JCOMMOPS](http://www.jcommops.org/board) this one is weird and is kind of a desktop site, with different windows built in. 
+
