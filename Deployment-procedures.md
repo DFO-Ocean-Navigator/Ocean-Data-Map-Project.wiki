@@ -35,3 +35,6 @@ on the fly Class 4)
 6. Re-generate the JavaScript files (if necessary) on Dory
 
 7. Restart uWSGI-Emperor on Dory 
+
+## Cronjobs 
+New scripts should be placed in the scripts folder and if they are to be run from a cron job they should be put in  /etc/cron.d/ocean_navigator where possible. (keep password and security sensitive information off git hub) 
