@@ -11,6 +11,10 @@
 # Ocean Currents
 [GlobCurrent](http://globcurrent.oceandatalab.com) interactive map showing ocean currents from satellite observations and model derivations.
 
+# Weather
+
+[MeteoCentre+](http://meteocentre.com/plus/) is a Web Mapping Service (WMS) viewer displaying Environment Canada's data. Several data products are available for viewing including GIOPS model output.
+
 # Drifter/Argo and measurement tracker 
 [EMODnet](http://www.emodnet-physics.eu/Map/) European Marine Observation and Data Network
 
