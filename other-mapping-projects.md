@@ -8,7 +8,9 @@
 
 [EarthWindMap](https://earth.nullschool.net/#current/wind/surface/level/waterman=-57.55,-0.13,147) shows lots of different earth views with different weather overlays under the wind layer. 
 
-# Ocean Currents
+# Ocean data
+[BlueLink](http://130.56.244.252/) is very much like the ocean navigator at first glance. It has some user design, the ability to create videos, split screen (up to 4). It has different datasets and class4s. However, it has fewer analytical tools. 
+
 [GlobCurrent](http://globcurrent.oceandatalab.com) interactive map showing ocean currents from satellite observations and model derivations.
 
 # Weather
