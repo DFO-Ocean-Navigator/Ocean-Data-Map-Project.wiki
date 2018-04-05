@@ -9,9 +9,15 @@ _16 July 2016_ - _present_
 #### Model 
 ???? - _present_
 ## RIOPS Daily 
+We calculate this from the RIOPS files
+### Available dates 
+#### Navigator
 _19 July 2016_ - _present_
 
 ## RIOPS Monthly
+We calculate this from the RIOPS Daily files  
+### Available dates 
+#### Navigator
 _August 2016_ - _present_
 
 
