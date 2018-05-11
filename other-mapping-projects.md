@@ -13,6 +13,8 @@
 
 [GlobCurrent](http://globcurrent.oceandatalab.com) interactive map showing ocean currents from satellite observations and model derivations.
 
+[octopus beta](https://octopus.zoo.ox.ac.uk/beta/apps) is a tool like the ocean navigator but the analysis tools are quite different as are the available datasets 
+
 # Weather
 
 [MeteoCentre+](http://meteocentre.com/plus/) is a Web Mapping Service (WMS) viewer displaying Environment Canada's data. Several data products are available for viewing including GIOPS model output.
