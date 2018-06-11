@@ -1,0 +1,1 @@
+The testing scripts are found in the `tests/` directory. They can be invoked by: `python -m unittest tests/test_*.py`
