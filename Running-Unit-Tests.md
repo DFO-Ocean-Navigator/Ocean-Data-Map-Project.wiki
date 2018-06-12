@@ -1,3 +1,5 @@
+Normally our [Jenkins pipeline](trinity:8181) would automagically run these tests, but if you're in the process of writing new ones it is worth testing them yourself.
+
 The testing scripts are found in the `tests/` directory. They can be invoked by: 
 ```python
 python -m unittest tests/test_*.py
