@@ -25,6 +25,9 @@ _August 2016_ - _present_
 [CMC GIOPS V1.1.1 Product Manual](http://collaboration.cmc.ec.gc.ca/cmc/CMOI/product_guide/docs/lib/product_manual_giops-111_20160208_e.pdf)
 
 [CCMEP GIOPS V2.1 Technical Note](http://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/technote_giops-210_e.pdf)
+
+[README_GIOPS](http://dd.weather.gc.ca/model_giops/doc/README_GIOPS.txt)
+
 ## Daily 
 We download this data. 
 ### Available dates 
