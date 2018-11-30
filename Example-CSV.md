@@ -1,3 +1,5 @@
+The Ocean Navigator can parse CSV files from the web browser, however they must be in the following format and include the header:
+
 latitude, longitude
 
 35.4006, -60.6212
