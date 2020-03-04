@@ -40,7 +40,8 @@ Optional attributes are indicated as such.
 * `unit` Variable units.
 * `scale` Colourmap scale. See example below.
 * `zero_centered` (OPTIONAL) Values can be "true" or "false". This should be set to "true" for vector variables only (excluding magnitude variables). Default is "false".
-* `equation` Define a calculated variable here by implementing a simple math expression
+* `equation` (OPTIONAL) Define a calculated variable here by implementing a simple math expression or by calling a function defined in `data/calculated_parser/functions.py`.
+* `dims`
 * `scale_factor` (OPTIONAL) Scale variable values by this constant. Default is `1.0`.
 
 ## Example
