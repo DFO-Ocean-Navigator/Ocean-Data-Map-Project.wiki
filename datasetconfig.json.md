@@ -35,6 +35,14 @@ Optional attributes are indicated as such.
 * `time_dim_units` The units of the time dimension as seen in `ncdump -h`. See example below.
 * `cache` (OPTIONAL) Time (in hours) to keep generated tiles from the dataset in the filesystem cache. If not defined, tiles will be stored indefinitely in the `TILE_CACHE_DIR` defined on `oceannavigator.cfg`.
 
+### Variable attributes
+* `name` User-friendly name for the dataset. Displayed in the front-end in the variable dropdown menu.
+* `unit` Variable units.
+* `scale` Colourmap scale. See example below.
+* `zero_centered` (OPTIONAL) Values can be "true" or "false". This should be set to "true" for vector variables only (excluding magnitude variables). Default is "false".
+* `equation` Define a calculated variable here by implementing a simple math expression
+* `scale_factor` (OPTIONAL) Scale variable values by this constant. Default is `1.0`.
+
 ## Example
 ```python
 "wcps_2dll": {
