@@ -1,4 +1,5 @@
 ## Schema
+Format: `attribute: DATA_TYPE`
 ```python
 {
     "dataset_key": {
@@ -20,9 +21,12 @@
 }
 ```
 ## Attribute details
+Optional attributes are indicated as such.
+
 * `name` User-friendly name for the dataset. Displayed in the front-end in the dataset dropdown menu.
-* `attribution` A string containing the source of the dataset.
-* `climatology`
+* `attribution` (OPTIONAL) A string containing the source of the dataset.
+* `climatology` (UNUSED ATTRIBUTE) URL to a climatology dataset.
+* `help` (OPTIONAL) Summary text of the dataset displayed in the front-end.
 * `enabled` If `true`, the Navigator will "see" this dataset and make it available to the API (and the front-end by extension).
 * `quantum` The time scale of the dataset. Values can be "hour", "day", or "month".
 * `time_dim_units` The units of the time dimension as seen in `ncdump -h`. See example below.
