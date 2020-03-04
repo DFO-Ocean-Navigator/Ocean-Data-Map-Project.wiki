@@ -29,6 +29,7 @@ Optional attributes are indicated as such.
 * `help` (OPTIONAL) Summary text of the dataset displayed in the front-end.
 * `enabled` If `true`, the Navigator will "see" this dataset and make it available to the API (and the front-end by extension).
 * `quantum` The time scale of the dataset. Values can be "hour", "day", or "month".
+* `url` Path to an sqlite database output by the index tool, an OpenDAP URL, or a single netCDF file.
 * `time_dim_units` The units of the time dimension as seen in `ncdump -h`. See example below.
 
 ## Example
