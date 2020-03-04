@@ -24,6 +24,8 @@
 * `attribution` A string containing the source of the dataset.
 * `climatology`
 * `enabled` If `true`, the Navigator will "see" this dataset and make it available to the API (and the front-end by extension).
+* `quantum` The time scale of the dataset. Values can be "hour", "day", or "month".
+* `time_dim_units` The units of the time dimension as seen in `ncdump -h`. See example below.
 
 ## Example
 ```python
