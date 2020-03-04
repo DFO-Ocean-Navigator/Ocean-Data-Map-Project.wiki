@@ -19,6 +19,8 @@
     },
 }
 ```
+## Details
+
 ## Example
 ```python
 "wcps_2dll": {
