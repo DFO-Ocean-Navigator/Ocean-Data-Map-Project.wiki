@@ -19,7 +19,11 @@
     },
 }
 ```
-## Details
+## Attribute details
+* `name` User-friendly name for the dataset. Displayed in the front-end in the dataset dropdown menu.
+* `attribution` A string containing the source of the dataset.
+* `climatology`
+* `enabled` If `true`, the Navigator will "see" this dataset and make it available to the API (and the front-end by extension).
 
 ## Example
 ```python
