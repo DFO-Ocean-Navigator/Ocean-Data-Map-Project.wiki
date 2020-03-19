@@ -10,6 +10,10 @@ Format: `attribute: DATA_TYPE`
         "help": STRING,
         "quantum": STRING,
         "url": STRING,
+        "geo_ref": {
+            "url": STRING,
+            "drop_variables": LIST,
+        },
         "lat_var_key": STRING,
         "long_var_key": STRING,
         "time_dim_units": STRING,
@@ -29,7 +33,8 @@ Optional attributes are indicated as such.
 * `help` (OPTIONAL) Summary text of the dataset displayed in the front-end.
 * `enabled` If `true`, the Navigator will "see" this dataset and make it available to the API (and the front-end by extension).
 * `quantum` The time scale of the dataset. Values can be "hour", "day", or "month".
-* `url` Path to an sqlite database output by the index tool, an OpenDAP URL, or a single netCDF file.
+* `url` Path to an sqlite database output by the index tool, an OPeNDAP URL, or a single netCDF file.
+* `geo_ref`  (OPTIONAL) Dictionary containing information about a geo-reference dataset that will be merged into a dataset from an OPeNDAP URL or netCDF file. See `geo_ref` Attribute below for more details.
 * `lat_var_key` key of the latitude variable in the dataset.
 * `lon_var_key` key of the longitude variable in the dataset.
 * `time_dim_units` The units of the time dimension as seen in `ncdump -h`. See example below.
@@ -44,7 +49,12 @@ Optional attributes are indicated as such.
 * `dims` (OPTIONAL/REQUIRED) Specify the dimensions a calculated variable should have. OPTIONAL if not defining an `equation`, REQUIRED otherwise.
 * `scale_factor` (OPTIONAL) Scale variable values by this constant. Default is `1.0`.
 
-## Example
+### `geo_ref` Attribute
+The geo-reference dataset is a mapping of model grid x-y indices and longitude-latitude coordinates. It is used for datasets such as those from the SalishSeaCast NEMO model for which the longitude-latitude coordinates are not included as coordinates or variables due to dataset structure requirements imposed by ERDDAP. The `geo_ref` attribute has 1 required and 1 optional element:
+* `url` An OPeNDAP URL or file system path from which to load the geo-reference dataset
+* `drop_variables` (OPTIONAL) A list of variable names in the geo-reference dataset that are to be excluded when it is merged into the associated OPeNDAP URL or netCDF dataset
+
+## Examples
 ```python
 "wcps_2dll": {
         "url": "/data/db/wcps-2dll.sqlite3",
@@ -65,6 +75,29 @@ Optional attributes are indicated as such.
             "magwindsurf": { "name": "Suface Wind Velocity", "unit": "m/s", "scale": [0, 15], "equation": "magnitude(uwindsurf, vwindsurf)",  "dims": ["time", "latitude", "longitude"] },
             "votemper": { "name": "Temperature", "unit": "Celsius", "scale": [-0.07, 5], "equation": "votemper - 273.15", "dims": ["time", "latitude", "longitude"] },
             "tairsurf": { "name": "Surface Air Temperature", "unit": "Celsius", "scale": [-20, 20], "equation": "tairsurf - 273.15", "dims": ["time", "latitude", "longitude"] }
+        }
+    },
+```
+
+```python
+    "salishseacast_2d_ssh": {
+        "enabled": true,
+        "name": "SalishSeaCast Sea Surface Height",
+        "envtype": ["ocean"],
+        "type": "historical",
+        "url": "https://salishsea.eos.ubc.ca/erddap/griddap/ubcSSgSurfaceTracerFields1hV19-05",
+        "geo_ref": {
+            "url": "/data/grids/salishsea/geo_reference_201702.nc",
+            "drop_variables": ["bathymetry"]
+        },
+        "quantum": "hour",
+        "time_dim_units": "seconds since 1970-01-01 00:00:00",
+        "lat_var_key": "latitude",
+        "lon_var_key": "longitude",
+        "attribution": "Mesoscale Ocean & Atmosphere Dynamics Group (MOAD), Earth, Ocean & Atmopspheric Sciences (EOAS), University of British Columbia",
+        "help": "",
+        "variables": {
+            "ssh": { "name":  "Sea Surface Height", "unit":  "m", "scale":  [-4, 4], "zero_centered": "true" }
         }
     },
 ```
